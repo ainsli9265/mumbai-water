@@ -1,5 +1,4 @@
-// ---------- Bibliography (filterable by chapter) ----------
-// Annotations are working drafts: rewrite them in your own words after reading each source.
+// Bibliography (filterable by chapter)
 const SOURCES = [
   {
     ref: 'Anand, N. (2017). <i>Hydraulic City: Water and the Infrastructures of Citizenship in Mumbai</i>. Duke University Press.',
