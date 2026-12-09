@@ -53,7 +53,6 @@ section { padding: 4rem 2.5rem; background: var(--pale); border-bottom: 2px soli
 }
 
 .cite { font-size: .8rem; color: #445566; }
-.hero .cite { color: #c9dbe6; }
 
 /* layout */
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; }

@@ -26,6 +26,5 @@ To host turn on GitHub Pages for the `main` branch.
 - Check these claims against the sources:
   - the 34% leakage figure and the 5,940 vs 3,850 MLD projection in S. Sarkar 2025
   - the 67% regional share and the Middle Vaitarna date (2014 per Tiwale 2026; Anand's map says 2012)
-- Find the original NYT article by Peer (2015). The current link goes to a reprint.
 - Add a link to Anand's *Ek Dozen Paani* films once you have checked their license.
 - Add about 4 more news, web or other sources to reach the course's 10.
