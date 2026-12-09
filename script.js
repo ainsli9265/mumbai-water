@@ -4,19 +4,19 @@ const SOURCES = [
     ref: 'Anand, N. (2017). <i>Hydraulic City: Water and the Infrastructures of Citizenship in Mumbai</i>. Duke University Press.',
     url: "https://library.oapen.org/handle/20.500.12657/31718",
     chapters: [1, 2, 3, 4, 5, 6, 7],
-    adds: "The site's structure and central claim. Ethnography in Jogeshwari (2007–9) introducing hydraulic citizenship: recognition through water that is incremental, intermittent and reversible.",
+    adds: "An ethnography of Jogeshwari (2007–9) that introduces hydraulic citizenship: recognition through water that is incremental, intermittent and reversible.",
   },
   {
     ref: "Tiwale, S. (2021). Number narratives of water shortages: Delinking water resources development from water distribution in Mumbai, India. <i>Water Alternatives, 14</i>(3), 841–865.",
     url: "https://doaj.org/article/b961ac637ef44fcda10cb219c9373548",
     chapters: [1],
-    adds: "How high per capita standards were used again and again to overestimate demand and build 'number narratives' of shortage that justified new dams.",
+    adds: "How high per capita standards were used again and again to overestimate demand and build \"number narratives\" of shortage that justified new dams.",
   },
   {
     ref: 'Tiwale, S., & Wagle, S. (2024). "Taming" a wicked problem: Selective problematisation of issues of urban water supply in Mumbai. <i>Journal of Asian and African Studies</i>.',
     url: "https://doi.org/10.1177/00219096241287718",
     chapters: [1],
-    adds: "Document-based support for the claim that scarcity is manufactured: planners reduced universal access to a city-level shortage, which justified new dams.",
+    adds: "Argues that planners reduced the problem of universal access to a city-level shortage, which justified new dams.",
   },
   {
     ref: "Lubeck-Schricker, M., Patil-Deshmukh, A., Murthy, S. L., Chaubey, M. D., Boomkar, B., Shaikh, N., Shitole, T., Eliasziw, M., & Subbaraman, R. (2023). Divided infrastructure: Legal exclusion and water inequality in an urban slum in Mumbai, India. <i>Environment and Urbanization, 35</i>(1), 178–198.",
@@ -46,7 +46,7 @@ const SOURCES = [
     ref: "Wagle, P. S. (2020). <i>Persistence of water access conflicts in Mumbai: Narratives and politics</i> [Doctoral dissertation, University of California, Irvine].",
     url: "https://escholarship.org/uc/item/1x19c3qt",
     chapters: [4, 5],
-    adds: "Why the conflict over slum water access persists despite abundant water, comparing the narratives of engineers, officials and politicians, and activists.",
+    adds: "Why the conflict over water access in settlements persists despite abundant water, comparing the narratives of engineers, officials and politicians, and activists.",
   },
   {
     ref: "Zozmann, H., Klassert, C., Klauer, B., & Gawel, E. (2022). Water procurement time and its implications for household water demand: Insights from a water diary study in five informal settlements of Pune, India. <i>Water, 14</i>(7), 1009.",
@@ -58,7 +58,7 @@ const SOURCES = [
     ref: "Ghorpade, A., Sinha, A. K., & Kalbar, P. P. (2021). Drivers for intermittent water supply in India: Critical review and perspectives. <i>Frontiers in Water, 3</i>, 696630.",
     url: "https://www.frontiersin.org/journals/water/articles/10.3389/frwa.2021.696630/full",
     chapters: [3, 4, 5],
-    adds: "Technical background on intermittent supply and its 'vicious cycle', and the case for 24/7 supply that Anand's fieldwork complicates.",
+    adds: "Reviews the causes of intermittent supply in India, its \"vicious cycle\" of failure, and the case for 24/7 supply.",
   },
   {
     ref: 'Bayliss, K., & Deekshit, P. (2024). "Water for all": The unlikely confluence of divergent interests (in resisting neoliberalism and promoting human rights) in Mumbai\'s slums. <i>Geoforum</i>.',
@@ -70,13 +70,13 @@ const SOURCES = [
     ref: "Ramakrishnan, K., O'Reilly, K., & Budds, J. (2021). The temporal fragility of infrastructure: Theorizing decay, maintenance, and repair. <i>Environment and Planning E: Nature and Space</i>.",
     url: "https://journals.sagepub.com/doi/10.1177/2514848620979712",
     chapters: [5, 7],
-    adds: "A framework for decay, maintenance and repair as phases that produce social difference, used for the leaks and conclusion sections.",
+    adds: "A framework for decay, maintenance and repair as phases that produce social difference.",
   },
   {
     ref: "Chatterjee, B., & Roy, A. (2021). <i>Creating urban water resilience in India: A water balance study of Chennai, Bengaluru, Coimbatore, and Delhi</i>. Observer Research Foundation.",
     url: "https://www.orfonline.org/public/uploads/posts/pdf/20221229133455.pdf",
     chapters: [5],
-    adds: "Shows that leakage of 20 to 50 percent is a national pattern, not a Mumbai exception.",
+    adds: "Finds leakage of 20 to 50% in Chennai, Bengaluru, Coimbatore and Delhi.",
   },
   {
     ref: "Sarkar, D. (2023). <i>Gender in the waterscape: Creating economic ripples in India's labour markets</i> (ORF Occasional Paper No. 423). Observer Research Foundation.",
@@ -88,7 +88,7 @@ const SOURCES = [
     ref: "Sarkar, S. (2025, May 23). Rethinking Mumbai's Gargai dam and urban water futures. Observer Research Foundation.",
     url: "https://www.orfonline.org/expert-speak/rethinking-mumbai-s-gargai-dam-and-urban-water-futures",
     chapters: [1, 4, 5],
-    adds: "Current figures on the Gargai dam, demand projections to 2041 and the roughly 34 percent of supply lost, and a note that exclusion continues after 2022.",
+    adds: "Current figures on the Gargai dam, demand projections to 2041 and the roughly 34% of supply lost, and a note that exclusion continues after 2022.",
   },
   {
     ref: "Tiwale, S. (2026, June 17). Water at metropolitan scale: How Mumbai came to dominate regional water resources. India Water Portal.",
@@ -106,7 +106,7 @@ const SOURCES = [
     ref: "Peer, B. (2015, June 19). In India's largest Muslim ghetto. <i>The Hindu</i>.",
     url: "https://www.thehindu.com/opinion/op-ed/in-indias-largest-muslim-ghetto/article7330090.ece",
     chapters: [6],
-    adds: "Describes neglect of water and public services in Mumbra, placing Anand's Premnagar chapter in a wider pattern.",
+    adds: "Describes neglect of water and public services in Mumbra, a town in Thane district where Muslim residents moved after riots.",
   },
 ];
 
