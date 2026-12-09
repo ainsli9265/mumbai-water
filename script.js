@@ -1,4 +1,4 @@
-// Bibliography (filterable by chapter)
+// Bibliography
 const SOURCES = [
   {
     ref: 'Anand, N. (2017). <i>Hydraulic City: Water and the Infrastructures of Citizenship in Mumbai</i>. Duke University Press.',
@@ -110,54 +110,13 @@ const SOURCES = [
   },
 ];
 
-const CHAPTER_FILTERS = [
-  ["All", 0],
-  ["1 · Scare Cities", 1],
-  ["2 · Settlement", 2],
-  ["3 · Time Pé", 3],
-  ["4 · Social Work", 4],
-  ["5 · Leaks", 5],
-  ["6 · Disconnection", 6],
-  ["Conclusion", 7],
-];
 const CHAPTER_NAMES = { 1: "Ch. 1", 2: "Ch. 2", 3: "Ch. 3", 4: "Ch. 4", 5: "Ch. 5", 6: "Ch. 6", 7: "Conclusion" };
 
-let currentChapter = 0;
-
-function showEntries() {
-  const list = SOURCES.filter(
-    (s) =>
-      (currentChapter === 0 || s.chapters.includes(currentChapter))
-  );
-  document.getElementById("entries").innerHTML = list.length
-    ? list
-        .map(
-          (s) => `
-      <div class="entry">
-        <div class="tags">${s.chapters.map((c) => CHAPTER_NAMES[c]).join(", ")}</div>
-        <p class="ref">${s.ref} <a href="${s.url}" target="_blank" rel="noopener">Link</a></p>
-        <p>${s.adds}</p>
-      </div>`
-        )
-        .join("")
-    : '<p class="cite">No sources match this filter.</p>';
-}
-
-function makeFilters(boxId, options, onPick) {
-  const box = document.getElementById(boxId);
-  options.forEach(([label, value], i) => {
-    const btn = document.createElement("button");
-    btn.textContent = label;
-    if (i === 0) btn.classList.add("on");
-    btn.addEventListener("click", () => {
-      box.querySelectorAll("button").forEach((b) => b.classList.remove("on"));
-      btn.classList.add("on");
-      onPick(value);
-      showEntries();
-    });
-    box.appendChild(btn);
-  });
-}
-
-makeFilters("chapterFilters", CHAPTER_FILTERS, (v) => (currentChapter = v));
-showEntries();
+document.getElementById("entries").innerHTML = SOURCES.map(
+  (s) => `
+  <div class="entry">
+    <div class="tags">${s.chapters.map((c) => CHAPTER_NAMES[c]).join(", ")}</div>
+    <p class="ref">${s.ref} <a href="${s.url}" target="_blank" rel="noopener">Link</a></p>
+    <p>${s.adds}</p>
+  </div>`
+).join("");

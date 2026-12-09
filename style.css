@@ -47,7 +47,7 @@ section { padding: 4rem 2.5rem; background: var(--pale); border-bottom: 2px soli
 .hero a, .hero .label, .nav-title { color: var(--sky); }
 
 /* small uppercase labels */
-.label, .tag, .tags, .filter-label, .nav-title {
+.label, .tag, .tags, .nav-title {
   margin: 0 0 .4rem; font-size: .75rem; font-weight: 700;
   letter-spacing: .08em; text-transform: uppercase; color: var(--green);
 }
@@ -58,7 +58,7 @@ section { padding: 4rem 2.5rem; background: var(--pale); border-bottom: 2px soli
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; }
 @media (max-width: 1000px) { .cols { grid-template-columns: 1fr; } }
 
-.facts, .portraits, .tensions, .stages {
+.facts, .portraits, .stages {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; margin: 1.5rem 0;
 }
 .facts { grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
@@ -86,13 +86,6 @@ section { padding: 4rem 2.5rem; background: var(--pale); border-bottom: 2px soli
 .timeline { list-style: none; padding-left: 1.2rem; border-left: 4px solid var(--sage); }
 .timeline li { margin-bottom: 1.2rem; }
 .timeline b { display: block; color: var(--navy); }
-
-/* bibliography filters */
-.filters button {
-  font: inherit; font-size: .8rem; padding: .35rem .9rem; margin: 0 .3rem .5rem 0; cursor: pointer;
-  border: 2px solid var(--sage); border-radius: 99px; background: #fff; color: var(--navy);
-}
-.filters button.on { background: var(--navy); color: #fff; border-color: var(--navy); }
 
 footer { padding: 3rem 2.5rem; background: var(--navy); color: #d5e3ec; font-size: .85rem; }
 footer b { color: var(--sky); }

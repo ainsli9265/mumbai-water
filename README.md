@@ -7,7 +7,7 @@ To host turn on GitHub Pages for the `main` branch.
 
 - `index.html`: all the page content
 - `style.css`: styles
-- `script.js`: the bibliography filter (contains the source list)
+- `script.js`: the bibliography (contains the source list)
 - `images/`: figures and photos taken from sources. Credited in captions on the page.
 
 ## Images and where they come from
