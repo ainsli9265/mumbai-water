@@ -116,7 +116,7 @@ document.getElementById("entries").innerHTML = SOURCES.map(
   (s) => `
   <div class="entry">
     <div class="tags">${s.chapters.map((c) => CHAPTER_NAMES[c]).join(", ")}</div>
-    <p class="ref">${s.ref} <a href="${s.url}" target="_blank" rel="noopener">Link</a></p>
+    <p>${s.ref} <a href="${s.url}" target="_blank" rel="noopener">Link</a></p>
     <p>${s.adds}</p>
   </div>`
 ).join("");
