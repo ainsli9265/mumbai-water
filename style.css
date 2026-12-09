@@ -19,7 +19,7 @@ body {
   margin: 0;
   background: var(--cream);
   color: var(--ink);
-  font-family: Georgia, "Palatino Linotype", serif;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   font-size: 1.1rem;
   line-height: 1.65;
 }
@@ -30,15 +30,13 @@ a { color: var(--navy-2); text-decoration-color: var(--sage); text-decoration-th
 nav {
   position: sticky; top: 0; z-index: 10;
   background: var(--navy);
-  font-family: system-ui, sans-serif;
   font-size: .8rem;
-  overflow-x: auto;
-  white-space: nowrap;
+  text-align: center;
   padding: .55rem 1rem;
   border-bottom: 4px solid var(--sage);
 }
 nav a {
-  color: #fff; text-decoration: none; margin-right: .4rem;
+  color: #fff; text-decoration: none; margin: .1rem .15rem;
   padding: .25rem .7rem; border-radius: 99px; display: inline-block;
 }
 nav a:hover { background: var(--sky); color: var(--navy); }
@@ -66,8 +64,7 @@ h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.15; margin: 0 0 .5rem
 h3 { font-size: 1.15rem; margin: 0 0 .5rem; color: var(--navy); }
 
 .label {
-  display: inline-block;
-  font-family: system-ui, sans-serif; font-size: .72rem; font-weight: 700;
+  display: inline-block; font-size: .72rem; font-weight: 700;
   letter-spacing: .1em; text-transform: uppercase;
   background: var(--sage); color: #fff;
   padding: .25rem .75rem; border-radius: 99px; margin-bottom: .9rem;
@@ -75,7 +72,7 @@ h3 { font-size: 1.15rem; margin: 0 0 .5rem; color: var(--navy); }
 section:nth-of-type(even) .label { background: var(--navy); }
 
 .question { font-style: italic; color: var(--sage-dark); font-size: 1.25rem; margin-top: 0; }
-.cite, .note { font-family: system-ui, sans-serif; font-size: .8rem; color: var(--soft); }
+.cite, .note { font-size: .8rem; color: var(--soft); }
 
 /* ---------- hero ---------- */
 .hero {
@@ -99,8 +96,7 @@ section:nth-of-type(even) .label { background: var(--navy); }
 @media (max-width: 800px) { .cols { grid-template-columns: 1fr; gap: 1.5rem; } }
 
 .box {
-  background: #fff; border-radius: 14px; padding: 1.25rem;
-  font-family: system-ui, sans-serif; font-size: .9rem;
+  background: #fff; border-radius: 14px; padding: 1.25rem; font-size: .9rem;
   border-top: 6px solid var(--sky);
   box-shadow: 6px 6px 0 var(--sage);
 }
@@ -115,12 +111,12 @@ figcaption { margin-top: .75rem; line-height: 1.45; }
 /* ---------- fact cards ---------- */
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin: 2rem 0; }
 .fact {
-  border-radius: 14px; padding: 1rem 1.1rem; font-family: system-ui, sans-serif; font-size: .85rem;
+  border-radius: 14px; padding: 1rem 1.1rem; font-size: .85rem;
   background: var(--navy); color: #e6eff5;
 }
 .fact:nth-child(3n+2) { background: var(--sage); color: #fff; }
 .fact:nth-child(3n)   { background: var(--sky); color: var(--navy); }
-.fact b { display: block; font-family: Georgia, serif; font-size: 2rem; line-height: 1.15; color: #fff; }
+.fact b { display: block; font-size: 2rem; line-height: 1.15; color: #fff; }
 .fact:nth-child(3n) b { color: var(--navy); }
 .fact .cite { color: inherit; opacity: .8; }
 
@@ -132,7 +128,7 @@ figcaption { margin-top: .75rem; line-height: 1.45; }
   width: 1rem; height: 1rem; border-radius: 50%; background: var(--sky); border: 3px solid var(--navy);
 }
 .timeline li:nth-child(even)::before { background: var(--sage); }
-.timeline b { font-family: Georgia, serif; font-size: 1.4rem; display: block; color: var(--navy); }
+.timeline b { font-size: 1.4rem; display: block; color: var(--navy); }
 
 /* ---------- checklist ---------- */
 .checklist { list-style: none; margin: 0; padding: 0; }
@@ -142,14 +138,53 @@ figcaption { margin-top: .75rem; line-height: 1.45; }
   background: var(--sage); color: #fff; font-size: .8rem; text-align: center; line-height: 1.3rem;
 }
 .checklist small { display: block; color: var(--soft); }
+.checklist li.extra::before { content: "!"; background: var(--coral); }
+.checklist li.extra { font-style: italic; }
+
+/* ---------- where the water goes: 12 stages ---------- */
+.stages {
+  list-style: none; counter-reset: stage; margin: 2rem 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; font-size: .88rem;
+}
+.stages li {
+  counter-increment: stage; position: relative;
+  background: #fff; border-radius: 14px; padding: 1rem 1rem 1rem 3.6rem;
+  border-left: 6px solid var(--sky);
+}
+.stages li:nth-child(3n+2) { border-left-color: var(--sage); }
+.stages li:nth-child(3n) { border-left-color: var(--navy); }
+.stages li::before {
+  content: counter(stage); position: absolute; left: .9rem; top: .9rem;
+  width: 2rem; height: 2rem; border-radius: 50%; text-align: center; line-height: 2rem;
+  background: var(--navy); color: #fff; font-weight: 700;
+}
+.stages li:nth-child(3n+2)::before { background: var(--sage); }
+.stages li:nth-child(3n)::before { background: var(--sky); color: var(--navy); }
+.stages b { display: block; color: var(--navy); font-size: .95rem; margin-bottom: .2rem; }
+.stages .cite { display: block; margin-top: .4rem; font-size: .72rem; }
+
+/* ---------- household portraits ---------- */
+.portraits { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; margin: 1.25rem 0 .75rem; }
+.portraits .box p { color: var(--soft); margin: .4rem 0 0; }
+.portraits .tag {
+  display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+  background: var(--sky); color: var(--navy) !important; padding: .15rem .6rem; border-radius: 99px; margin: 0 0 .5rem !important;
+}
+.portraits .box:nth-child(2) .tag { background: var(--sage); color: #fff !important; }
+.portraits .box:nth-child(3) .tag { background: var(--coral); color: #fff !important; }
+
+.filter-label { font-size: .72rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .1em; color: var(--sage-dark); margin: 1rem 0 .4rem;
+}
 
 /* ---------- tensions ---------- */
 .tensions { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; margin-top: 2rem; }
 .tensions .box p { margin: .4rem 0 0; color: var(--soft); }
+.tensions .box p b { color: var(--navy); }
 
 /* ---------- bibliography ---------- */
 .filters button {
-  font-family: system-ui, sans-serif; font-size: .8rem; padding: .4rem .9rem; margin: 0 .3rem .5rem 0;
+  font: inherit; font-size: .8rem; padding: .4rem .9rem; margin: 0 .3rem .5rem 0;
   border: 2px solid var(--sage); border-radius: 99px; background: #fff; color: var(--navy); cursor: pointer;
 }
 .filters button:hover { background: var(--sage-pale); }
@@ -161,14 +196,14 @@ figcaption { margin-top: .75rem; line-height: 1.45; }
 .entry:nth-child(even) { border-left-color: var(--sage); }
 .entry .ref { margin: 0 0 .5rem; font-size: .98rem; }
 .entry .tags {
-  display: inline-block; font-family: system-ui, sans-serif; font-size: .72rem; font-weight: 600;
+  display: inline-block; font-size: .72rem; font-weight: 600;
   background: var(--sky-pale); color: var(--navy); padding: .15rem .6rem; border-radius: 99px; margin-bottom: .5rem;
 }
 .entry p { margin: .3rem 0 0; font-size: .93rem; color: var(--soft); }
 
 /* ---------- footer ---------- */
 footer {
-  padding: 3rem 1.5rem; font-family: system-ui, sans-serif; font-size: .85rem;
+  padding: 3rem 1.5rem; font-size: .85rem;
   background: var(--navy); color: #d5e3ec; border-top: 6px solid var(--sage);
 }
 footer b { color: var(--sky); }

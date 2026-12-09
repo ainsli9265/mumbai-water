@@ -24,9 +24,8 @@ To host turn on GitHub Pages for the `main` branch.
 
 - Rewrite the bibliography annotations in `script.js` in your own words after reading each source. Most of them are based only on abstracts or excerpts.
 - Check these claims against the sources:
-  - the 1995 cut-off date being extended to 2000
-  - the 2014 High Court order (cited to Subbaraman & Murthy 2015, which is not in the bibliography yet)
-  - the 34% leakage figure in S. Sarkar 2025
+  - the 34% leakage figure and the 5,940 vs 3,850 MLD projection in S. Sarkar 2025
+  - the 67% regional share and the Middle Vaitarna date (2014 per Tiwale 2026; Anand's map says 2012)
 - Find the original NYT article by Peer (2015). The current link goes to a reprint.
 - Add a link to Anand's *Ek Dozen Paani* films once you have checked their license.
-- Add the sources that would close the gap: about 2 scholarly and 6 news or web sources.
+- Add about 4 more news, web or other sources to reach the course's 10.
