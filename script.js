@@ -13,7 +13,7 @@ const SOURCES = [
     adds: "How high per capita standards were used again and again to overestimate demand and build \"number narratives\" of shortage that justified new dams.",
   },
   {
-    ref: 'Tiwale, S., & Wagle, S. (2025). "Taming" a wicked problem: Selective problematisation of issues of urban water supply in Mumbai. <i>Journal of Asian and African Studies</i>.',
+    ref: 'Tiwale, S., & Wagle, S. (2024). "Taming" a wicked problem: Selective problematisation of issues of urban water supply in Mumbai. <i>Journal of Asian and African Studies</i>.',
     url: "https://doi.org/10.1177/00219096241287718",
     chapters: [1],
     adds: "Argues that planners reduced the problem of universal access to a city-level shortage, which justified new dams.",
@@ -34,7 +34,7 @@ const SOURCES = [
     ref: "Subbaraman, R., Shitole, S., Shitole, T., Sawant, K., O'Brien, J., Bloom, D. E., & Patil-Deshmukh, A. (2013). The social ecology of water in a Mumbai slum: Failures in water quality, quantity, and reliability. <i>BMC Public Health</i>.",
     url: "https://doi.org/10.1186/1471-2458-13-173",
     chapters: [2, 6],
-    adds: "Ground-level evidence from Kaula Bandar, a non-notified settlement on a wharf, of what lacking legal access to municipal water means for quality, quantity, cost and health.",
+    adds: "Evidence from Kaula Bandar, a non-notified settlement, of what lacking legal access to city water means for quality, quantity, cost and health.",
   },
   {
     ref: "Subbaraman, R., & Murthy, S. L. (2015). The right to water in the slums of Mumbai, India. <i>Bulletin of the World Health Organization</i>.",
@@ -58,12 +58,12 @@ const SOURCES = [
     ref: 'Bayliss, K., & Deekshit, P. (2024). "Water for all": The unlikely confluence of divergent interests (in resisting neoliberalism and promoting human rights) in Mumbai\'s slums. <i>Geoforum</i>.',
     url: "https://doi.org/10.1016/j.geoforum.2024.104024",
     chapters: [4],
-    adds: "What happened after Anand's fieldwork: reforms did not transform the system, and the 2022 Water for All policy emerged from an unlikely alignment of interests.",
+    adds: "After Anand's fieldwork, market reforms did not transform the system, and the 2022 Water for All policy came from an unlikely alignment of interests.",
   },
   {
     ref: "Ramakrishnan, K., O'Reilly, K., & Budds, J. (2021). The temporal fragility of infrastructure: Theorizing decay, maintenance, and repair. <i>Environment and Planning E: Nature and Space</i>.",
     url: "https://journals.sagepub.com/doi/10.1177/2514848620979712",
-    chapters: [5, 7],
+    chapters: [7],
     adds: "A framework for decay, maintenance and repair as phases that produce social difference.",
   },
   {
@@ -82,7 +82,7 @@ const SOURCES = [
     ref: "Sarkar, S. (2025, May 23). Rethinking Mumbai's Gargai dam and urban water futures. Observer Research Foundation.",
     url: "https://www.orfonline.org/english/expert-speak/rethinking-mumbai-s-gargai-dam-and-urban-water-futures",
     chapters: [1, 4, 5],
-    adds: "Current figures on the Gargai dam, demand projections to 2041 and the roughly 34% of supply lost, and a note that exclusion continues after 2022.",
+    adds: "Current Gargai dam figures, demand projections to 2041, the roughly 34% of supply lost, and continued exclusion after 2022.",
   },
   {
     ref: "Tiwale, S. (2026, June 17). Water at metropolitan scale: How Mumbai came to dominate regional water resources. India Water Portal.",
@@ -94,7 +94,7 @@ const SOURCES = [
     ref: "Kothari, S. (2026, January). Gargai dam project: Mumbai's next water source or a threat to state's ecological integrity? Land Conflict Watch.",
     url: "https://www.landconflictwatch.org/conflicts/gargai-dam-project-mumbai-s-next-water-source-or-a-threat-to-state-s-ecological-integrity",
     chapters: [1],
-    adds: "The Gargai dam's footprint: about 844 hectares including about 652 hectares of the Tansa Wildlife Sanctuary, about 310,000 trees, two villages submerged and about 2,500 people affected.",
+    adds: "The Gargai dam's footprint: about 844 hectares of land, 310,000 trees, two villages and 2,500 people.",
   },
   {
     ref: "Business Today Desk. (2024, February 14). Mumbai's water stock hits lowest level in three years, city stares at cuts. <i>Business Today</i>.",
